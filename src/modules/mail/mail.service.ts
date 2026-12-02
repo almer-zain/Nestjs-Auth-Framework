@@ -12,6 +12,22 @@ export class MailService {
     private readonly configService: ConfigService,
   ) {}
 
+  // TODO: Consider adding a method to send a generic email with subject, body, and optional attachments.
+  sendVerificationEmail(email: string, verifyUrl: string) {
+    return this.mailerService.sendMail({
+      to: email,
+      subject: 'Verify your email address',
+      template: './verify-email', // Path to your .hbs file
+      context: {
+        verifyUrl: verifyUrl,
+        supportEmail: this.configService.get<string>(
+          'SUPPORT_EMAIL',
+          'support@example.com',
+        ),
+      },
+    });
+  }
+
   /**
    * Sends a modern password reset email with both a code and a direct link.
    */

@@ -2,7 +2,7 @@ import { Injectable, Logger } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { LessThan, Repository } from 'typeorm';
 import { Cron } from '@nestjs/schedule';
-import { User } from '../users/entities/user.entity';
+import { User } from '../users/entities/users.entity';
 
 /**
  * Scheduled GDPR and Data Retention Cleanup Worker.

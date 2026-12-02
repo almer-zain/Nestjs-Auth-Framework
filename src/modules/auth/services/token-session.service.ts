@@ -10,7 +10,7 @@ import { Repository } from 'typeorm';
 import { JwtService, JwtSignOptions } from '@nestjs/jwt';
 import type { ConfigType } from '@nestjs/config';
 
-import { User } from '../../users/entities/user.entity';
+import { User } from '../../users/entities/users.entity';
 import { UserSession } from '../entities/user-session.entity';
 import { AccountWithRoles } from '../../roles/entities/role.entity';
 import { AuthCryptoUtil } from '../utils/auth-crypto.util';

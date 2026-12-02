@@ -14,7 +14,7 @@ import { generateSecret, generateURI, verify } from 'otplib';
 import * as QRCode from 'qrcode';
 import * as crypto from 'crypto';
 
-import { User } from '../../users/entities/user.entity';
+import { User } from '../../users/entities/users.entity';
 import { AuthCryptoUtil } from '../utils/auth-crypto.util';
 import jwtConfig from 'src/config/namespaces/jwt.config';
 import {

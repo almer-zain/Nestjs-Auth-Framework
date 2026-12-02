@@ -3,7 +3,7 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import * as crypto from 'crypto';
 
-import { User } from '../users/entities/user.entity';
+import { User } from '../users/entities/users.entity';
 import { UserSession } from './entities/user-session.entity';
 import { CaptchaService } from './captcha.service';
 import { DeviceService } from './device.service';

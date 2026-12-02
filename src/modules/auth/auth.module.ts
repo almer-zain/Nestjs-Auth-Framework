@@ -3,7 +3,7 @@ import { AuthService } from './auth.service';
 import { AuthController } from './auth.controller';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { AccountDevice } from './entities/account-device.entity';
-import { User } from '../users/entities/user.entity';
+import { User } from '../users/entities/users.entity';
 import { JwtModule } from '@nestjs/jwt';
 import { MailerModule } from '@nestjs-modules/mailer';
 import { CaptchaService } from './captcha.service';

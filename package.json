@@ -62,7 +62,7 @@
     "mysql2": "^3.22.3",
     "nestjs-graceful-shutdown": "^2.0.0",
     "nestjs-pino": "^4.6.1",
-    "nodemailer": "^9.0.3",
+    "nodemailer": "^10.6.2",
     "otplib": "^13.4.0",
     "passport": "^0.7.0",
     "passport-google-oauth20": "^2.0.0",
@@ -117,11 +117,11 @@
     "typescript-eslint": "^8.20.0"
   },
   "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8",
     "js-yaml": "^5.2.2",
     "linkify-it": "^5.0.2",
-    "mailparser": {
-      "nodemailer": "^9.0.5"
-    }
+    "nodemailer": "^10.6.2"
   },
   "jest": {
     "moduleFileExtensions": [
@@ -140,5 +140,8 @@
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
   },
-  "allowScripts": {}
+  "allowScripts": {
+    "argon2@0.45.1": true,
+    "bcrypt": true
+  }
 }
