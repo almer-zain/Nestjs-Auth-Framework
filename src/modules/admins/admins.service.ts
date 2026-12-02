@@ -7,7 +7,7 @@ import {
 } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { In, Repository } from 'typeorm';
-import { User } from '../users/entities/user.entity';
+import { User } from '../users/entities/users.entity';
 import { Role } from '../roles/entities/role.entity';
 import { UserSession } from '../auth/entities/user-session.entity';
 import { BanUserDto } from './dto/ban-user.dto';

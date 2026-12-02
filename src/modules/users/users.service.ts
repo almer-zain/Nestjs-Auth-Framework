@@ -8,7 +8,7 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Not, In, Repository } from 'typeorm';
 import { CreateUserDto } from './dto/create-user.dto';
 import { UpdateUserDto } from './dto/update-user.dto';
-import { User } from './entities/user.entity';
+import { User } from './entities/users.entity';
 import { PaginationQueryDto } from 'src/common/dto/pagination.dto';
 import { AccessControlUtil } from 'src/utils/access-control.util';
 import { JwtPayload } from 'src/common/types/jwt-types';

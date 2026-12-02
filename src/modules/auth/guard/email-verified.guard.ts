@@ -6,7 +6,7 @@ import {
 } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import { User } from 'src/modules/users/entities/user.entity';
+import { User } from 'src/modules/users/entities/users.entity';
 import { RequestWithUser } from 'src/common/types/jwt-types';
 
 @Injectable()

@@ -24,7 +24,7 @@ import {
 } from '@nestjs/swagger';
 
 import { AuthService } from './auth.service';
-import { User } from '../users/entities/user.entity';
+import { User } from '../users/entities/users.entity';
 import { JwtAuthGuard } from './guard/jwt-auth.guard';
 import { CurrentUser } from 'src/common/decorators/current-user.decorator';
 

@@ -4,7 +4,7 @@ import { Repository } from 'typeorm';
 import * as crypto from 'crypto';
 import { ConfigService } from '@nestjs/config';
 
-import { User } from '../../users/entities/user.entity';
+import { User } from '../../users/entities/users.entity';
 import { MailService } from '../../mail/mail.service';
 import { AuthCryptoUtil } from '../utils/auth-crypto.util';
 import type { VerificationResult } from '../types/auth.types';
