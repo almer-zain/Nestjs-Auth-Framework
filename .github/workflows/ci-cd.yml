@@ -2,9 +2,9 @@ name: NestJS Docker CI/CD
 
 on:
   push:
-    branches: [ "main", "development" ]
+    branches: [ "main", "develop" ]
   pull_request:
-    branches: [ "main", "development" ]
+    branches: [ "main", "develop" ]
 
 jobs:
   # Job 1: Run Linter & Tests
