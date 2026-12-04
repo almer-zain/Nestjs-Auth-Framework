@@ -24,9 +24,9 @@ import { CreateUserDto } from './dto/create-user.dto';
 import { UpdateUserDto } from './dto/update-user.dto';
 import { JwtAuthGuard } from '../auth/guard/jwt-auth.guard';
 import { PermissionsGuard } from '../permissions/guards/permissions.guard';
-import { PaginationQueryDto } from 'src/common/dto/pagination.dto';
-import type { JwtPayload } from 'src/common/types/jwt-types';
-import { CurrentUser } from 'src/common/decorators/current-user.decorator';
+import { PaginationQueryDto } from '@/common/dto/pagination.dto';
+import type { JwtPayload } from '@/common/types/jwt-types';
+import { CurrentUser } from '@/common/decorators/current-user.decorator';
 import { RequirePermissions } from '../permissions/decorators/permissions.decorator';
 
 @ApiTags('Users')

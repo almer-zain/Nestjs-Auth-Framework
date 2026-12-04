@@ -8,6 +8,7 @@
   },
   "moduleNameMapper": {
     "^src/(.*)$": "<rootDir>/../src/$1",
+    "^@/(.*)$": "<rootDir>/../src/$1",
     "^sanitize-html$": "<rootDir>/mocks/sanitize-html.js"
   }
 }

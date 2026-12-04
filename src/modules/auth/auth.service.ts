@@ -12,7 +12,7 @@ import { TokenSessionService } from './services/token-session.service';
 import { TwoFactorService } from './services/two-factor.service';
 import { PasswordResetService } from './services/password-reset.service';
 import { AuthCryptoUtil } from './utils/auth-crypto.util';
-import { getErrorStack } from 'src/utils/error.util';
+import { getErrorStack } from '@/utils/error.util';
 
 import { RegisterDto } from './dto/register.dto';
 import { LoginDto } from './dto/login.dto';

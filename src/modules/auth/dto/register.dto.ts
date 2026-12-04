@@ -7,11 +7,11 @@ import {
   IsString,
   MinLength,
 } from 'class-validator';
-import { IsValidUsername } from 'src/utils/auth-decorator.util';
+import { IsValidUsername } from '@/utils/auth-decorator.util';
 import {
   transformEmail,
   transformSanitizeHtmlClean,
-} from 'src/utils/sanitize.util';
+} from '@/utils/sanitize.util';
 
 export class RegisterDto {
   @ApiProperty()

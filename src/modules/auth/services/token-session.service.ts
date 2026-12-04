@@ -14,7 +14,7 @@ import { User } from '../../users/entities/users.entity';
 import { UserSession } from '../entities/user-session.entity';
 import { AccountWithRoles } from '../../roles/entities/role.entity';
 import { AuthCryptoUtil } from '../utils/auth-crypto.util';
-import jwtConfig from 'src/config/namespaces/jwt.config';
+import jwtConfig from '@/config/namespaces/jwt.config';
 import { AuthTokens, RefreshTokenPayload } from '../types/auth.types';
 
 /**

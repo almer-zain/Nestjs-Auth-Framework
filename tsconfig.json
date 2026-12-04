@@ -15,7 +15,7 @@
     "outDir": "./dist",
     "types": ["jest", "node"],
     "paths": {
-      "src/*": ["./src/*"]
+      "@/*": ["./src/*"]
     },
     "incremental": true,
     "skipLibCheck": true,

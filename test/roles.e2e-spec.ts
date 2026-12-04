@@ -9,10 +9,10 @@ import { INestApplication, ValidationPipe } from '@nestjs/common';
 import request from 'supertest';
 import { Express } from 'express';
 import { JwtService } from '@nestjs/jwt';
-import { CaptchaService } from 'src/modules/auth/captcha.service';
-import { MailService } from 'src/modules/mail/mail.service';
-import { DeviceService } from 'src/modules/auth/device.service';
-import { AppModule } from 'src/app.module';
+import { CaptchaService } from '@/modules/auth/captcha.service';
+import { MailService } from '@/modules/mail/mail.service';
+import { DeviceService } from '@/modules/auth/device.service';
+import { AppModule } from '@/app.module';
 import { AuthTestHelper } from './helpers/auth-test.helper';
 import { setupGracefulShutdown } from 'nestjs-graceful-shutdown';
 

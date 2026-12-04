@@ -1,5 +1,5 @@
 import { JwtService } from '@nestjs/jwt';
-import { JwtPayload } from 'src/common/types/jwt-types';
+import { JwtPayload } from '@/common/types/jwt-types';
 
 export class AuthTestHelper {
   constructor(private readonly jwtService: JwtService) {}

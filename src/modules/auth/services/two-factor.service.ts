@@ -16,7 +16,7 @@ import * as crypto from 'crypto';
 
 import { User } from '../../users/entities/users.entity';
 import { AuthCryptoUtil } from '../utils/auth-crypto.util';
-import jwtConfig from 'src/config/namespaces/jwt.config';
+import jwtConfig from '@/config/namespaces/jwt.config';
 import {
   GeneratedTwoFactorSecret,
   EnableTwoFactorResult,

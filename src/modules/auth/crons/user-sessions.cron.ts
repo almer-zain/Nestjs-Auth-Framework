@@ -3,7 +3,7 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { Cron, CronExpression } from '@nestjs/schedule';
 import { UserSession } from '../entities/user-session.entity';
-import { getErrorStack } from 'src/utils/error.util';
+import { getErrorStack } from '@/utils/error.util';
 
 /**
  * Scheduled worker responsible for database sanitation of expired and revoked user sessions.

@@ -5,8 +5,8 @@ import {
   ForbiddenException,
 } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
-import { RequestWithUser } from 'src/common/types/jwt-types';
-import { AccessControlUtil } from 'src/utils/access-control.util';
+import { RequestWithUser } from '@/common/types/jwt-types';
+import { AccessControlUtil } from '@/utils/access-control.util';
 import { ROLES_KEY } from '../decorators/roles.decorator';
 
 @Injectable()

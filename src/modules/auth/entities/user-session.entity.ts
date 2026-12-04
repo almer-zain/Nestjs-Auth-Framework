@@ -8,7 +8,7 @@ import {
   JoinColumn,
   Index,
 } from 'typeorm';
-import { User } from '../../users/entities/users.entity';
+import { User } from '@/modules/users/entities/users.entity';
 
 @Entity('user_sessions')
 export class UserSession {
@@ -19,7 +19,7 @@ export class UserSession {
   @Column({ type: 'int' })
   userId: number;
 
-  @ManyToOne(() => User, (user) => user.sessions, { onDelete: 'CASCADE' })
+  @ManyToOne(() => User, (user: User) => user.sessions, { onDelete: 'CASCADE' })
   @JoinColumn({ name: 'userId' })
   user: User;
 

@@ -16,7 +16,7 @@ import { ApiTags, ApiOperation, ApiBearerAuth } from '@nestjs/swagger';
 import { RolesService } from './roles.service';
 import { CreateRoleDto } from './dto/create-role.dto';
 import { UpdateRoleDto } from './dto/update-role.dto';
-import { PaginationQueryDto } from 'src/common/dto/pagination.dto';
+import { PaginationQueryDto } from '@/common/dto/pagination.dto';
 import { JwtAuthGuard } from '../auth/guard/jwt-auth.guard';
 import { RequirePermissions } from '../permissions/decorators/permissions.decorator';
 import { PermissionsGuard } from '../permissions/guards/permissions.guard';

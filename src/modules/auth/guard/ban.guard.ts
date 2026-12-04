@@ -8,8 +8,8 @@ import {
 import { Reflector } from '@nestjs/core';
 import { CACHE_MANAGER } from '@nestjs/cache-manager';
 import type { Cache } from 'cache-manager';
-import { IS_PUBLIC_KEY } from 'src/common/decorators/public.decorator';
-import { RequestWithUser } from 'src/common/types/jwt-types';
+import { IS_PUBLIC_KEY } from '@/common/decorators/public.decorator';
+import { RequestWithUser } from '@/common/types/jwt-types';
 
 /**
  * Guard that enforces instant account ban enforcement.
