@@ -1,6 +1,6 @@
 import { Injectable, Logger } from '@nestjs/common';
 import { MailerService } from '@nestjs-modules/mailer';
-import { getErrorMessage, getErrorStack } from 'src/utils/error.util';
+import { getErrorMessage, getErrorStack } from '@/utils/error.util';
 import { ConfigService } from '@nestjs/config';
 
 @Injectable()

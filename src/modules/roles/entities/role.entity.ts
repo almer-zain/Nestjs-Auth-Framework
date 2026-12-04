@@ -1,5 +1,5 @@
 // entities/role.entity.ts
-import { Permission } from 'src/modules/permissions/entities/permission.entity';
+import { Permission } from '../../permissions/entities/permission.entity';
 import {
   Column,
   CreateDateColumn,

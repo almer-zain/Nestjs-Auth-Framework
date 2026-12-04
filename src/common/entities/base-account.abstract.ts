@@ -10,7 +10,7 @@ import {
   BeforeUpdate,
 } from 'typeorm';
 import { Exclude } from 'class-transformer';
-import { Role } from 'src/modules/roles/entities/role.entity';
+import { Role } from '@/modules/roles/entities/role.entity';
 
 export abstract class BaseAccount {
   @PrimaryGeneratedColumn()

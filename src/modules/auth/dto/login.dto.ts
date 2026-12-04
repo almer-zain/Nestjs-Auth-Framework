@@ -1,7 +1,7 @@
 import { ApiProperty } from '@nestjs/swagger';
 import { IsEmail, IsOptional, IsString } from 'class-validator';
 import { Transform } from 'class-transformer';
-import { transformEmail, transformTrim } from 'src/utils/sanitize.util';
+import { transformEmail, transformTrim } from '@/utils/sanitize.util';
 
 export class LoginDto {
   @ApiProperty()

@@ -3,7 +3,7 @@ import { PassportStrategy } from '@nestjs/passport';
 import { Strategy, Profile, VerifyCallback } from 'passport-google-oauth20';
 import { Injectable, Inject } from '@nestjs/common';
 import type { ConfigType } from '@nestjs/config'; // Use 'import type' for isolatedModules
-import oauthConfig from 'src/config/namespaces/oauth.config';
+import oauthConfig from '@/config/namespaces/oauth.config';
 
 @Injectable()
 export class GoogleStrategy extends PassportStrategy(Strategy, 'google') {

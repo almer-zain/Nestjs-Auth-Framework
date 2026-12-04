@@ -1,8 +1,8 @@
 import { ApiProperty } from '@nestjs/swagger';
 import { Transform } from 'class-transformer';
 import { IsEmail, IsString, MinLength } from 'class-validator';
-import { Match } from 'src/utils/auth-decorator.util';
-import { transformEmail, transformTrim } from 'src/utils/sanitize.util';
+import { Match } from '@/utils/auth-decorator.util';
+import { transformEmail, transformTrim } from '@/utils/sanitize.util';
 
 export class ResetPasswordDto {
   @ApiProperty()

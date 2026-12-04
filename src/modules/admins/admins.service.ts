@@ -12,7 +12,7 @@ import { Role } from '../roles/entities/role.entity';
 import { UserSession } from '../auth/entities/user-session.entity';
 import { BanUserDto } from './dto/ban-user.dto';
 import { AssignRolesDto } from './dto/assign-roles.dto';
-import { PaginationQueryDto } from 'src/common/dto/pagination.dto';
+import { PaginationQueryDto } from '@/common/dto/pagination.dto';
 import { type Cache, CACHE_MANAGER } from '@nestjs/cache-manager';
 
 /**

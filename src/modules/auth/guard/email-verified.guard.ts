@@ -6,8 +6,8 @@ import {
 } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import { User } from 'src/modules/users/entities/users.entity';
-import { RequestWithUser } from 'src/common/types/jwt-types';
+import { User } from '@/modules/users/entities/users.entity';
+import { RequestWithUser } from '@/common/types/jwt-types';
 
 @Injectable()
 export class EmailVerifiedGuard implements CanActivate {

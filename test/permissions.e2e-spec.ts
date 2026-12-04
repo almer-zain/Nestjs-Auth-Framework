@@ -20,9 +20,9 @@ import request from 'supertest';
 import { Express } from 'express';
 import { AppModule } from './../src/app.module';
 import { JwtService } from '@nestjs/jwt';
-import { CaptchaService } from 'src/modules/auth/captcha.service';
-import { MailService } from 'src/modules/mail/mail.service';
-import { DeviceService } from 'src/modules/auth/device.service';
+import { CaptchaService } from '@/modules/auth/captcha.service';
+import { MailService } from '@/modules/mail/mail.service';
+import { DeviceService } from '@/modules/auth/device.service';
 import { AuthTestHelper } from './helpers/auth-test.helper';
 
 /**

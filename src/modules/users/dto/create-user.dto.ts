@@ -13,7 +13,7 @@ import {
   transformEmail,
   transformSanitizeHtml,
   transformSanitizeHtmlClean,
-} from 'src/utils/sanitize.util';
+} from '@/utils/sanitize.util';
 
 export class CreateUserDto {
   @ApiProperty()

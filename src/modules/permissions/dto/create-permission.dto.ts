@@ -7,7 +7,7 @@ import {
   Matches,
   MaxLength,
 } from 'class-validator';
-import { transformSanitizeHtmlClean } from 'src/utils/sanitize.util';
+import { transformSanitizeHtmlClean } from '@/utils/sanitize.util';
 
 export class CreatePermissionDto {
   @ApiProperty({ example: 'users.create' })

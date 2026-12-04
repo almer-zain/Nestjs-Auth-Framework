@@ -26,7 +26,7 @@ import {
 import { AuthService } from './auth.service';
 import { User } from '../users/entities/users.entity';
 import { JwtAuthGuard } from './guard/jwt-auth.guard';
-import { CurrentUser } from 'src/common/decorators/current-user.decorator';
+import { CurrentUser } from '@/common/decorators/current-user.decorator';
 
 import { RegisterDto } from './dto/register.dto';
 import { LoginDto } from './dto/login.dto';

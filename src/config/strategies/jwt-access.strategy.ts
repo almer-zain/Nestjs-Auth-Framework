@@ -4,7 +4,7 @@ import { PassportStrategy } from '@nestjs/passport';
 import { Injectable, Inject, UnauthorizedException } from '@nestjs/common';
 import type { ConfigType } from '@nestjs/config';
 import jwtConfig from '../namespaces/jwt.config';
-import { JwtPayload } from 'src/common/types/jwt-types';
+import { JwtPayload } from '@/common/types/jwt-types';
 import { CACHE_MANAGER } from '@nestjs/cache-manager';
 import type { Cache } from 'cache-manager';
 
